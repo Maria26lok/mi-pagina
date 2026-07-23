@@ -1,0 +1,464 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(216, 215, 215);
+    font-family: "Nunito Sans", sans-serif; 
+    font-optical-sizing: auto; 
+    font-weight: 400; 
+    font-style: normal; 
+    font-variation-settings: "wdth" 100, "YTLC" 500; 
+    margin: 0; 
+}
+        .barra-movil {
+            background-color: #1B432E;
+            padding: 16px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .barra-movil a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 14px;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .barra-movil a:hover {
+            color: #FFB703;
+        }
+
+        .seccion-principal {
+            max-width: 1050px;
+            margin: 35px auto;
+            padding: 35px;
+            background-color: white;
+            border-radius: 14px;
+            box-shadow: 0 5px 16px rgba(0, 0, 0, 0.08);
+        }
+
+        .titulo-principal {
+            margin: 0 0 15px 0;
+            color: #1B432E;
+            font-size: 40px;
+            text-align: center;
+        }
+
+        .subtitulo-soporte {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 40px;
+            text-align: center;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .proceso-contenedor {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .tarjeta-paso {
+            background-color: #f8faf9;
+            border: 1px solid #e2e8e5;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            position: relative;
+        }
+
+        .tarjeta-paso .numero {
+            background-color: #FFB703;
+            color: #1B432E;
+            font-weight: bold;
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin: 0 auto 15px auto;
+            font-size: 16px;
+        }
+
+        .tarjeta-paso h3 {
+            color: #1B432E;
+            font-size: 18px;
+            margin-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .tarjeta-paso p {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #555;
+            margin: 0;
+        }
+
+        .bloque-seguro {
+            background-color: #eaf2ed;
+            border-left: 5px solid #1B432E;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 50px;
+        }
+
+        .bloque-seguro h2 {
+            color: #1B432E;
+            margin-top: 0;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .bloque-seguro p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #444;
+        }
+
+        .bloque-seguro ul {
+            margin: 0;
+            padding-left: 20px;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        .bloque-seguro li {
+            margin-bottom: 8px;
+        }
+
+
+        .faq-seccion {
+            margin-bottom: 50px;
+        }
+
+        .faq-seccion h2 {
+            color: #1B432E;
+            font-size: 26px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        details {
+            background-color: #f9f9f9;
+            border: 1px solid #e3e3e3;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            padding: 15px;
+            transition: background-color 0.3s ease;
+        }
+
+        details[open] {
+            background-color: #ffffff;
+            border-color: #1B432E;
+        }
+
+        summary {
+            font-weight: bold;
+            color: #1B432E;
+            cursor: pointer;
+            font-size: 16px;
+            outline: none;
+            user-select: none;
+        }
+
+        summary::-webkit-details-marker {
+            color: #FFB703;
+        }
+
+        details p {
+            margin-top: 12px;
+            margin-bottom: 0;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .cta-reclamos {
+            background-color: #1B432E;
+            color: white;
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .cta-reclamos h2 {
+            margin-top: 0;
+            color: #FFB703;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .cta-reclamos p {
+            font-size: 16px;
+            margin-bottom: 25px;
+            color: #e1eae5;
+        }
+
+        .boton-cta {
+            display: inline-block;
+            padding: 14px 35px;
+            background-color: #FFB703;
+            color: #1B432E;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .boton-cta:hover {
+            background-color: white;
+            transform: translateY(-2px);
+        }
+
+
+
+
+
+
+        .contenedor-formulario {
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: white;
+            border-radius: 14px;
+            box-shadow: 0 5px 16px rgba(0, 0, 0, 0.08);
+        }
+
+        .titulo-reclamo {
+            margin: 0 0 10px 0;
+            color: #1B432E;
+            font-size: 32px;
+            text-align: center;
+        }
+
+        .subtitulo-reclamo {
+            font-size: 15px;
+            line-height: 1.5;
+            color: #666;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+  
+        .nota-informativa {
+            background-color: #fff9e6;
+            border-left: 4px solid #FFB703;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 30px;
+            font-size: 14px;
+            line-height: 1.5;
+            color: #66501a;
+        }
+
+        .fila-formulario {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .grupo-campo {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+        }
+
+        .grupo-campo.ancho-completo {
+            grid-column: span 2;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 14px;
+            color: #1B432E;
+            margin-bottom: 8px;
+        }
+
+        label span {
+            color: #b52222;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+            font-family: "Nunito Sans", sans-serif;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            background-color: #fafafa;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #1B432E;
+            background-color: #ffffff;
+            outline: none;
+            box-shadow: 0 0 5px rgba(27, 67, 46, 0.2);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Estilo para subir archivos */
+        .input-archivo {
+            background-color: #f3f5f4;
+            border: 2px dashed #1B432E;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .input-archivo:hover {
+            background-color: #e8ecea;
+        }
+
+        .input-archivo input[type="file"] {
+            display: block;
+            margin: 10px auto 0 auto;
+            font-size: 13px;
+        }
+
+        /* Checkbox de Términos */
+        .checkbox-terminos {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-top: 10px;
+            margin-bottom: 30px;
+        }
+
+        .checkbox-terminos input {
+            margin-top: 4px;
+        }
+
+        .checkbox-terminos label {
+            font-weight: normal;
+            font-size: 13px;
+            line-height: 1.4;
+            color: #555;
+            cursor: pointer;
+        }
+
+        /* Botón de Envío */
+        .contenedor-boton {
+            text-align: center;
+        }
+
+        .btn-enviar-reclamo {
+            background-color: #1B432E;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-enviar-reclamo:hover {
+            background-color: #FFB703;
+            color: #1B432E;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+footer {
+    background-color: #1B432E;
+    padding: 40px 20px 0 20px; 
+    color: #FFFFFF;
+    margin-top: 50px;
+}
+
+.footer-contenedor {
+    display: flex; 
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 30px;
+}
+
+.footer-columna {
+    flex: 1;
+    min-width: 180px;
+    padding: 0 10px;
+}
+
+.footer-columna h3 {
+    color: #FFB703;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.footer-columna a {
+    display: block; 
+    color: #b3c2ba;
+    font-size: 13px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-columna a:hover {
+    color: #FFFFFF;
+    text-decoration: underline; 
+}
+
+.pie-pagina {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin: 20px -20px 0 -20px; 
+}
+
+        @media (max-width: 768px) {
+            .contenedor-formulario {
+                margin: 20px 15px;
+                padding: 25px 20px;
+            }
+
+            .fila-formulario {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .grupo-campo.ancho-completo {
+                grid-column: span 1;
+            }
+
+            .titulo-reclamo {
+                font-size: 26px;
+            }
+        }

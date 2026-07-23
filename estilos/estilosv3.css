@@ -1,0 +1,206 @@
+
+body {
+    background-color: rgb(216, 215, 215);
+    font-family: "Nunito Sans", sans-serif; 
+    font-optical-sizing: auto; 
+    font-weight: 400; 
+    font-style: normal; 
+    font-variation-settings: "wdth" 100, "YTLC" 500; 
+    margin: 0; 
+}
+
+.barra-movil {
+    background-color: #1B432E;
+    padding: 16px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.barra-movil a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 14px;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.barra-movil a:hover {
+    color: #FFB703;
+}
+
+.seccion {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 14px;
+}
+
+.titulo-principal {
+    margin: 10;
+    color: #1B432E;
+    font-size: 40px;
+    text-align: center;
+}
+
+.titulo-seccion {
+    margin-bottom: 8px;
+    color: #1B432E;
+    font-size: 32px;
+}
+
+.subtitulo {
+    color: #397357;
+    font-size: 20px;
+}
+
+.tabla-tarifas {
+    width: 100%;
+    margin-top: 25px;
+    border-collapse: collapse;
+}
+
+.tabla-tarifas th {
+    background-color: #1B432E;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.tabla-tarifas td {
+    padding: 15px;
+    border: 1px solid #dddddd;
+}
+
+.tabla-tarifas span {
+    color: #b52222;
+    font-weight: bold;
+}
+
+.registro {
+    border-top: 6px solid #FFB703;
+}
+
+.empleo {
+    border-top: 6px solid #1B432E;
+}
+
+.registro h4,
+.empleo h4 {
+    color: #1B432E;
+    margin-top: 28px;
+    margin-bottom: 10px;
+}
+
+.contenedor-botones {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: #FFB703;
+    color: #1B432E;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.boton:hover {
+    background-color: #1B432E;
+    color: white;
+}
+
+.boton-secundario {
+    background-color: white;
+    color: #1B432E;
+    border: 2px solid #1B432E;
+}
+
+.boton-secundario:hover {
+    background-color: #1B432E;
+    color: white;
+}
+
+footer {
+    background-color: #1B432E;
+    padding: 40px 20px 0px 20px;
+    color: #FFFFFF;
+    margin-top: 50px;
+}
+
+.footer-contenedor {
+    display: flex; 
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 30px;
+}
+
+.footer-columna {
+    flex: 1;
+    min-width: 180px;
+    padding: 0 10px;
+}
+
+.footer-columna h3 {
+    color: #FFB703;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.footer-columna a {
+    display: block; 
+    color: #b3c2ba;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.footer-columna a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.pie-pagina {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin: 20px -20px 0 -20px; 
+}
+
+@media (max-width: 768px) {
+    .seccion {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    .titulo-principal {
+        font-size: 30px;
+    }
+
+    .titulo-seccion {
+        font-size: 26px;
+    }
+
+    .tabla-tarifas {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .contenedor-botones {
+        flex-direction: column;
+    }
+}

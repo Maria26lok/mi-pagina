@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./estilos/estilosv6.css">
+</head>
+<body>
+    <nav class="barra-movil">
+    <a href="./articulos-prohibidos.html">ARTÍCULOS PROHIBIDOS</a>
+    <a href="#tarifas">TARIFAS</a>
+    <a href="#registro">REGÍSTRATE</a>
+    <a href="#contacto">SOPORTE</a>
+</nav>
+<main class="seccion-principal">
+
+    <h1 class="titulo-principal">Soporte y Reclamos</h1>
+    <p class="subtitulo-soporte">
+        En AeroVía, nuestra prioridad es garantizar que tus paquetes lleguen seguros a su destino. Si algo no salió según lo esperado, aquí te indicamos cómo funciona nuestro proceso de soporte para resolver tu caso a la brevedad.
+    </p>
+
+    <!-- Sección de Pasos -->
+    <div class="proceso-contenedor">
+        <div class="tarjeta-paso">
+            <div class="numero">1</div>
+            <h3>Prepara tus Pruebas</h3>
+            <p>Ten a la mano tu número de guía (tracking), factura de compra original y fotografías visibles del paquete exterior e interior.</p>
+        </div>
+        <div class="tarjeta-paso">
+            <div class="numero">2</div>
+            <h3>Envía el Formulario</h3>
+            <p>Completa la solicitud formal de reclamo en línea detallando lo ocurrido. Te tomará menos de 5 minutos.</p>
+        </div>
+        <div class="tarjeta-paso">
+            <div class="numero">3</div>
+            <h3>Espera la Resolución</h3>
+            <p>Nuestro equipo de Auditoría Logística analizará el caso y se pondrá en contacto contigo en un plazo de 24 a 48 horas.</p>
+        </div>
+    </div>
+
+    <!-- Políticas de Seguro -->
+    <section class="bloque-seguro">
+        <h2>Políticas y Cobertura de Seguro</h2>
+        <p>
+            Todos tus envíos internacionales con AeroVía cuentan con un seguro básico de transporte. Para aplicar la cobertura, es importante conocer las siguientes directrices:
+        </p>
+        <ul>
+            <li><strong>Límite de tiempo:</strong> Tienes un máximo de <strong>5 días calendario</strong> tras recibir tu paquete para reportar daños físicos o faltantes.</li>
+            <li><strong>Seguro Adicional:</strong> Para compras de alto valor (tecnología, joyería, componentes), recomendamos declarar el valor real del paquete y pagar el 2% adicional de seguro para cobertura total.</li>
+            <li><strong>No cubierto:</strong> No nos hacemos responsables por decomisos aduanales si el paquete contiene <a href="./articulos-prohibidos.html" style="color: #1B432E; font-weight: bold; text-decoration: underline;">Artículos Prohibidos</a>.</li>
+        </ul>
+    </section>
+
+    <!-- Preguntas Frecuentes de Soporte -->
+    <section class="faq-seccion">
+        <h2>Preguntas Frecuentes de Soporte</h2>
+
+        <details>
+            <summary>¿Qué hago si mi paquete muestra daños exteriores al recibirlo?</summary>
+            <p>Toma fotos del paquete antes de abrirlo, especialmente de las zonas golpeadas, rotas o con cintas de seguridad alteradas. Luego, ábrelo y toma fotos del contenido. Envía el reporte inmediatamente mediante el formulario.</p>
+        </details>
+
+        <details>
+            <summary>Mi rastreo indica que el paquete fue entregado en Miami pero no aparece en mi casillero</summary>
+            <p>Las transportadoras locales (USPS, UPS, Amazon) a veces marcan los paquetes como "Entregados" hasta 24 horas antes de que físicamente lleguen a nuestras bodegas. Si tras 48 horas hábiles aún no se registra en tu sistema, inicia un reclamo con nosotros.</p>
+        </details>
+
+        <details>
+            <summary>¿Cuánto tiempo tarda la resolución de una pérdida de paquete?</summary>
+            <p>Para casos de extravío confirmado, nuestro equipo de aduanas y almacén realiza una búsqueda exhaustiva que toma de 3 a 5 días hábiles. Si se declara perdido de forma definitiva, se procede al reembolso según el valor declarado de tu envío.</p>
+        </details>
+
+        <details>
+            <summary>¿Puedo reclamar si mi paquete fue retenido en aduana?</summary>
+            <p>Las retenciones por aduanas de cada país dependen de las normativas legales locales. Si el artículo retenido es catalogado de libre tránsito pero requiere permisos (como en Perú o Chile), te asesoraremos sobre cómo tramitar la documentación para liberarlo.</p>
+        </details>
+    </section>
+
+    <!-- Banner de Acción Final -->
+    <section class="cta-reclamos">
+        <h2>¿No lograste resolver tu duda?</h2>
+        <p>Si tu inconveniente persiste y necesitas que un auditor logístico revise tu caso personalmente, presenta un reporte formal ahora mismo.</p>
+        <a href="./formulario-reclamos.html" class="boton-cta">Iniciar Formulario de Reclamo</a>
+    </section>
+
+</main>
+
+<main class="contenedor-formulario">
+    <h1 class="titulo-reclamo">Formulario de Reclamos</h1>
+    <p class="subtitulo-reclamo">En AeroVía queremos ayudarte. Si has tenido un inconveniente con tu envío, por favor completa este formulario y nuestro equipo de soporte te dará respuesta en un plazo máximo de 24 a 48 horas hábiles.</p>
+
+    <div class="nota-informativa">
+        <strong>Importante antes de iniciar:</strong> Para procesar reclamos sobre paquetes dañados, faltantes o pérdidas, es indispensable adjuntar las fotos de la caja/contenido y la factura de compra de la tienda de origen.
+    </div>
+
+    <form action="#" method="POST" enctype="multipart/form-data">
+        
+        <!-- Bloque 1: Datos Personales -->
+        <div class="fila-formulario">
+            <div class="grupo-campo">
+                <label for="nombre">Nombre y Apellido <span>*</span></label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+            </div>
+            <div class="grupo-campo">
+                <label for="casillero">Número de Casillero (ID AeroVía) <span>*</span></label>
+                <input type="text" id="casillero" name="casillero" placeholder="Ej. AV-12345" required>
+            </div>
+        </div>
+
+        <div class="fila-formulario">
+            <div class="grupo-campo">
+                <label for="correo">Correo Electrónico <span>*</span></label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+            </div>
+            <div class="grupo-campo">
+                <label for="telefono">Teléfono de Contacto <span>*</span></label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej. +56 9 1234 5678" required>
+            </div>
+        </div>
+
+        <!-- Bloque 2: Información del Paquete -->
+        <div class="fila-formulario">
+            <div class="grupo-campo">
+                <label for="tracking">Número de Tracking o Guía <span>*</span></label>
+                <input type="text" id="tracking" name="tracking" placeholder="Ej. 1Z9999W99999999999" required>
+            </div>
+            <div class="grupo-campo">
+                <label for="pais-destino">País de Destino del Envío <span>*</span></label>
+                <select id="pais-destino" name="pais-destino" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="venezuela">Venezuela</option>
+                    <option value="colombia">Colombia</option>
+                    <option value="dominicana">República Dominicana</option>
+                    <option value="chile">Chile</option>
+                    <option value="costarica">Costa Rica</option>
+                    <option value="panama">Panamá</option>
+                    <option value="peru">Perú</option>
+                    <option value="espana">España</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="fila-formulario">
+            <div class="grupo-campo ancho-completo">
+                <label for="tipo-reclamo">Tipo de Incidencia / Reclamo <span>*</span></label>
+                <select id="tipo-reclamo" name="tipo-reclamo" required>
+                    <option value="" disabled selected>Selecciona el motivo principal</option>
+                    <option value="paquete-danado">El paquete llegó con daños físicos</option>
+                    <option value="articulos-faltantes">Faltan artículos dentro del paquete recibido</option>
+                    <option value="perdida">Paquete no entregado / Sospecha de pérdida</option>
+                    <option value="demora-excesiva">Demora excesiva en los tiempos de entrega</option>
+                    <option value="error-cobro">Diferencia o error en el cobro de la tarifa</option>
+                    <option value="otro">Otro motivo (especificar abajo)</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Bloque 3: Detalle e Imágenes -->
+        <div class="grupo-campo ancho-completo">
+            <label for="detalles">Descripción Detallada del Reclamo <span>*</span></label>
+            <textarea id="detalles" name="detalles" placeholder="Por favor, describe detalladamente qué sucedió con tu paquete. Menciona qué artículos venían dentro y cualquier detalle relevante." required></textarea>
+        </div>
+
+        <div class="grupo-campo ancho-completo">
+            <label>Evidencias y Documentos Adjuntos (Fotos del empaque, contenido y/o facturas)</label>
+            <div class="input-archivo">
+                <label for="archivos" style="cursor: pointer; display: block; margin-bottom: 5px;">Haga clic aquí para seleccionar los archivos</label>
+                <span style="font-size: 12px; color: #666;">Formatos admitidos: JPG, PNG, PDF (Máx. 5MB por archivo)</span>
+                <input type="file" id="archivos" name="archivos[]" multiple>
+            </div>
+        </div>
+
+   
+        <div class="checkbox-terminos">
+            <input type="checkbox" id="terminos" name="terminos" required>
+            <label for="terminos">Declaró que toda la información provista en este formulario es verdadera y acepto las Políticas de Seguro y Reclamos de AeroVía para la evaluación de mi caso. <span>*</span></label>
+        </div>
+
+    
+        <div class="contenedor-boton">
+            <button type="submit" class="btn-enviar-reclamo">Enviar Reclamo Formal</button>
+        </div>
+
+    </form>
+</main>
+
+<footer>
+    <section class="footer-contenedor">
+        <div class="footer-columna">
+            <h3>Conócenos</h3>
+            <a href="./sobre-nosotros.html" target="_blank" rel="noopener">Sobre nosotros</a>
+            <a href="./sobre-nosotros.html" target="_blank" rel="noopener">Política de Privacidad</a>
+            <a href="./sobre-nosotros.html" target="_blank" rel="noopener">Términos y Condiciones</a>
+        </div>
+
+        <div class="footer-columna">
+            <h3>Gana con AeroVía</h3>
+            <a href="./gana-con-nosotros.html" target="_blank" rel="noopener">Tarifas</a>
+            <a href="./reguistro.html" target="_blank" rel="noopener">Regístrate</a>
+            <a href="./gana-con-nosotros.html" target="_blank" rel="noopener">Trabaja con AeroVía</a>
+        </div>
+
+        <div class="footer-columna">
+            <h3>Soporte y Contacto</h3>
+            <a href="./soporte-contacto.html" target="_blank" rel="noopener">Atención al Cliente</a>
+            <a href="./reclamos.html" target="_blank" rel="noopener">Formulario de Reclamos</a>
+        </div>
+
+        <div class="footer-columna">
+            <h3>Principales Destinos</h3>
+            <a href="./destinos-usa.html" target="_blank" rel="noopener">Envíos a Estados Unidos</a>
+            <a href="./destinos-latam.html" target="_blank" rel="noopener">Envíos a Latinoamérica</a>
+        </div>
+
+        <div class="footer-columna">
+            <h3 id="contacto">Síguenos</h3>
+            <a href="https://www.instagram.com/leomessi/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://x.com/Messismo10?lang=es" target="_blank" rel="noopener">X</a>
+            <a href="https://www.tiktok.com/@jungkook?lang=es" target="_blank" rel="noopener">TikTok</a>
+        </div>
+    </section>
+
+    <p class="pie-pagina">&copy; 2026 AeroVía - Mi Empresa de envíos</p>
+</footer>
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
